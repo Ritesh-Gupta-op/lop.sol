@@ -24,7 +24,7 @@ It eliminates reliance on centralized medical record systems and empowers patien
 | Event emissions | Each update is logged as an event for off-chain access |
 | Built with Solidity 0.8.x | Secure, gas-efficient smart contract version |
 ---
-
+contract link- https://celo-sepolia.blockscout.com/address/0xBD1f536a16737c3ee2c8c1763f74f17411ec481B?tab=index
 
 
 <img width="1920" height="1080" alt="Screenshot (544)" src="https://github.com/user-attachments/assets/b81f90ce-ef55-4447-b312-b4af604185a8" />
